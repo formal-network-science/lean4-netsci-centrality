@@ -52,3 +52,406 @@ title = "Axioms and characterizations"
 [[family]]
 id = 5
 title = "Ranking from directed interactions"
+
+# ---------------------------------------------------------------------------------------------
+# 1. Shortest paths and flows
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "freeman1978"
+family = 1
+order = 1
+authors = "Freeman"
+year = "1978"
+title = "Centrality in social networks conceptual clarification"
+url = "https://doi.org/10.1016/0378-8733(78)90021-7"
+kind = "method"
+root = "Freeman1978"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "freeman1991"
+family = 1
+order = 2
+authors = "Freeman, Borgatti, White"
+year = "1991"
+title = "Centrality in valued graphs: A measure of betweenness based on network flow"
+url = "https://doi.org/10.1016/0378-8733(91)90017-n"
+kind = "theory+method"
+root = "Freeman1991"
+status = "todo"
+
+[[paper]]
+id = "brandes2001"
+family = 1
+order = 3
+authors = "Brandes"
+year = "2001"
+title = "A faster algorithm for betweenness centrality"
+url = "https://doi.org/10.1080/0022250x.2001.9990249"
+kind = "theory+algorithm"
+root = "Brandes2001"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "eppstein2004"
+family = 1
+order = 4
+authors = "Eppstein, Wang"
+year = "2004"
+title = "Fast Approximation of Centrality"
+url = "https://doi.org/10.7155/jgaa.00081"
+kind = "theory+algorithm"
+root = "Eppstein2004"
+status = "todo"
+
+[[paper]]
+id = "brandes2005"
+family = 1
+order = 5
+authors = "Brandes, Fleischer"
+year = "2005"
+title = "Centrality Measures Based on Current Flow"
+url = "https://doi.org/10.1007/978-3-540-31856-9_44"
+kind = "theory+algorithm"
+root = "Brandes2005"
+status = "todo"
+note = "In STACS 2005, Lecture Notes in Computer Science 3404, pp. 533-544."
+
+[[paper]]
+id = "newman2005"
+family = 1
+order = 6
+authors = "Newman"
+year = "2005"
+title = "A measure of betweenness centrality based on random walks"
+url = "https://doi.org/10.1016/j.socnet.2004.11.009"
+kind = "theory+method"
+root = "Newman2005"
+status = "todo"
+
+[[paper]]
+id = "brautbar2010"
+family = 1
+order = 7
+authors = "Brautbar, Kearns"
+year = "2010"
+title = "Local Algorithms for Finding Interesting Individuals in Large Networks"
+url = "https://www.cis.upenn.edu/~mkearns/papers/nwlocal.pdf"
+kind = "theory+algorithm"
+root = "Brautbar2010"
+status = "todo"
+note = "In Innovations in Computer Science (ICS 2010), pp. 188-199."
+
+[[paper]]
+id = "riondato2016"
+family = 1
+order = 8
+authors = "Riondato, Kornaropoulos"
+year = "2016"
+title = "Fast approximation of betweenness centrality through sampling"
+url = "https://doi.org/10.1007/s10618-015-0423-0"
+kind = "theory+algorithm"
+root = "Riondato2016"
+status = "todo"
+
+[[paper]]
+id = "borassi2019"
+family = 1
+order = 9
+authors = "Borassi, Natale"
+year = "2019"
+title = "KADABRA is an ADaptive Algorithm for Betweenness via Random Approximation"
+url = "https://doi.org/10.1145/3284359"
+kind = "theory+algorithm"
+root = "Borassi2019"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 2. Walks and spectra
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "estrada2005"
+family = 2
+order = 1
+authors = "Estrada, Rodríguez-Velázquez"
+year = "2005"
+title = "Subgraph centrality in complex networks"
+url = "https://doi.org/10.1103/PhysRevE.71.056103"
+kind = "theory+method"
+root = "Estrada2005"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "ballester2006"
+family = 2
+order = 2
+authors = "Ballester, Calvó-Armengol, Zenou"
+year = "2006"
+title = "Who's Who in Networks. Wanted: The Key Player"
+url = "https://doi.org/10.1111/j.1468-0262.2006.00709.x"
+kind = "theory"
+root = "Ballester2006"
+status = "todo"
+
+[[paper]]
+id = "estrada2008"
+family = 2
+order = 3
+authors = "Estrada, Hatano"
+year = "2008"
+title = "Communicability in complex networks"
+url = "https://doi.org/10.1103/PhysRevE.77.036111"
+kind = "theory+method"
+root = "Estrada2008"
+status = "todo"
+
+[[paper]]
+id = "martin2014"
+family = 2
+order = 4
+authors = "Martin, Zhang, Newman"
+year = "2014"
+title = "Localization and centrality in networks"
+url = "https://doi.org/10.1103/PhysRevE.90.052808"
+kind = "theory+method"
+root = "Martin2014"
+status = "todo"
+
+[[paper]]
+id = "benzi2015"
+family = 2
+order = 5
+authors = "Benzi, Klymko"
+year = "2015"
+title = "On the Limiting Behavior of Parameter-Dependent Network Centrality Measures"
+url = "https://doi.org/10.1137/130950550"
+kind = "theory"
+root = "Benzi2015"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 3. PageRank and link analysis
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "kleinberg1999"
+family = 3
+order = 1
+authors = "Kleinberg"
+year = "1999"
+title = "Authoritative sources in a hyperlinked environment"
+url = "https://doi.org/10.1145/324133.324140"
+kind = "theory+method"
+root = "Kleinberg1999"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "ng2001-link"
+family = 3
+order = 2
+authors = "Ng, Zheng, Jordan"
+year = "2001"
+title = "Stable algorithms for link analysis"
+url = "https://doi.org/10.1145/383952.384003"
+kind = "theory+method"
+root = "Ng2001Link"
+status = "todo"
+note = "In the 24th Annual International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR 2001), pp. 258-266."
+
+[[paper]]
+id = "jeh2003"
+family = 3
+order = 3
+authors = "Jeh, Widom"
+year = "2003"
+title = "Scaling personalized web search"
+url = "https://doi.org/10.1145/775152.775191"
+kind = "theory+algorithm"
+root = "Jeh2003"
+status = "todo"
+note = "In the 12th International Conference on World Wide Web (WWW 2003), pp. 271-279."
+
+[[paper]]
+id = "boldi2005"
+family = 3
+order = 4
+authors = "Boldi, Santini, Vigna"
+year = "2005"
+title = "PageRank as a function of the damping factor"
+url = "https://doi.org/10.1145/1060745.1060827"
+kind = "theory"
+root = "Boldi2005"
+status = "todo"
+note = "In the 14th International Conference on World Wide Web (WWW 2005), pp. 557-566."
+
+[[paper]]
+id = "avrachenkov2007"
+family = 3
+order = 5
+authors = "Avrachenkov, Litvak, Nemirovsky, Osipova"
+year = "2007"
+title = "Monte Carlo Methods in PageRank Computation: When One Iteration is Sufficient"
+url = "https://doi.org/10.1137/050643799"
+kind = "theory+algorithm"
+root = "Avrachenkov2007"
+status = "todo"
+
+[[paper]]
+id = "chung2007"
+family = 3
+order = 6
+authors = "Chung"
+year = "2007"
+title = "The heat kernel as the pagerank of a graph"
+url = "https://doi.org/10.1073/pnas.0708838104"
+kind = "theory"
+root = "Chung2007"
+status = "todo"
+
+[[paper]]
+id = "bahmani2010"
+family = 3
+order = 7
+authors = "Bahmani, Chowdhury, Goel"
+year = "2010"
+title = "Fast incremental and personalized PageRank"
+url = "https://doi.org/10.14778/1929861.1929864"
+kind = "theory+algorithm"
+root = "Bahmani2010"
+status = "todo"
+
+[[paper]]
+id = "chen2017"
+family = 3
+order = 8
+authors = "Chen, Litvak, Olvera-Cravioto"
+year = "2017"
+title = "Generalized PageRank on directed configuration networks"
+url = "https://doi.org/10.1002/rsa.20700"
+kind = "theory"
+root = "Chen2017"
+status = "todo"
+
+[[paper]]
+id = "garavaglia2020"
+family = 3
+order = 9
+authors = "Garavaglia, van der Hofstad, Litvak"
+year = "2020"
+title = "Local weak convergence for PageRank"
+url = "https://doi.org/10.1214/19-aap1494"
+kind = "theory"
+root = "Garavaglia2020"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 4. Axioms and characterizations
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "palacios-huerta2004"
+family = 4
+order = 1
+authors = "Palacios-Huerta, Volij"
+year = "2004"
+title = "The Measurement of Intellectual Influence"
+url = "https://doi.org/10.1111/j.1468-0262.2004.00519.x"
+kind = "theory"
+root = "PalaciosHuerta2004"
+status = "todo"
+
+[[paper]]
+id = "altman2005"
+family = 4
+order = 2
+authors = "Altman, Tennenholtz"
+year = "2005"
+title = "Ranking systems: the PageRank axioms"
+url = "https://doi.org/10.1145/1064009.1064010"
+kind = "theory"
+root = "Altman2005"
+status = "todo"
+note = "In the 6th ACM Conference on Electronic Commerce (EC 2005), pp. 1-8."
+
+[[paper]]
+id = "boldi2014"
+family = 4
+order = 3
+authors = "Boldi, Vigna"
+year = "2014"
+title = "Axioms for Centrality"
+url = "https://doi.org/10.1080/15427951.2013.865686"
+kind = "theory"
+root = "Boldi2014"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "schoch2016"
+family = 4
+order = 4
+authors = "Schoch, Brandes"
+year = "2016"
+title = "Re-conceptualizing centrality in social networks"
+url = "https://doi.org/10.1017/s0956792516000401"
+kind = "theory"
+root = "Schoch2016"
+status = "todo"
+
+[[paper]]
+id = "boldi2017"
+family = 4
+order = 5
+authors = "Boldi, Luongo, Vigna"
+year = "2017"
+title = "Rank monotonicity in centrality measures"
+url = "https://doi.org/10.1017/nws.2017.21"
+kind = "theory"
+root = "Boldi2017"
+status = "todo"
+
+[[paper]]
+id = "bloch2023"
+family = 4
+order = 6
+authors = "Bloch, Jackson, Tebaldi"
+year = "2023"
+title = "Centrality measures in networks"
+url = "https://doi.org/10.1007/s00355-023-01456-4"
+kind = "theory"
+root = "Bloch2023"
+status = "todo"
+
+[[paper]]
+id = "was2023"
+family = 4
+order = 7
+authors = "Wąs, Skibski"
+year = "2023"
+title = "Axiomatic characterization of PageRank"
+url = "https://doi.org/10.1016/j.artint.2023.103900"
+kind = "theory"
+root = "Was2023"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 5. Ranking from directed interactions
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "de-bacco2018"
+family = 5
+order = 1
+authors = "De Bacco, Larremore, Moore"
+year = "2018"
+title = "A physical model for efficient ranking in networks"
+url = "https://doi.org/10.1126/sciadv.aar8260"
+kind = "theory+method"
+root = "DeBacco2018"
+status = "todo"
