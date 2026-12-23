@@ -58,9 +58,33 @@ title = "Ranking from directed interactions"
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "freeman1978"
+id = "sabidussi1966"
 family = 1
 order = 1
+authors = "Sabidussi"
+year = "1966"
+title = "The Centrality Index of a Graph"
+url = "https://doi.org/10.1007/bf02289527"
+kind = "theory"
+root = "Sabidussi1966"
+status = "todo"
+
+[[paper]]
+id = "freeman1977"
+family = 1
+order = 2
+authors = "Freeman"
+year = "1977"
+title = "A Set of Measures of Centrality Based on Betweenness"
+url = "https://doi.org/10.2307/3033543"
+kind = "method"
+root = "Freeman1977"
+status = "todo"
+
+[[paper]]
+id = "freeman1978"
+family = 1
+order = 3
 authors = "Freeman"
 year = "1978"
 title = "Centrality in social networks conceptual clarification"
@@ -73,7 +97,7 @@ starred = true
 [[paper]]
 id = "freeman1991"
 family = 1
-order = 2
+order = 4
 authors = "Freeman, Borgatti, White"
 year = "1991"
 title = "Centrality in valued graphs: A measure of betweenness based on network flow"
@@ -85,7 +109,7 @@ status = "todo"
 [[paper]]
 id = "brandes2001"
 family = 1
-order = 3
+order = 5
 authors = "Brandes"
 year = "2001"
 title = "A faster algorithm for betweenness centrality"
@@ -98,7 +122,7 @@ starred = true
 [[paper]]
 id = "eppstein2004"
 family = 1
-order = 4
+order = 6
 authors = "Eppstein, Wang"
 year = "2004"
 title = "Fast Approximation of Centrality"
@@ -110,7 +134,7 @@ status = "todo"
 [[paper]]
 id = "brandes2005"
 family = 1
-order = 5
+order = 7
 authors = "Brandes, Fleischer"
 year = "2005"
 title = "Centrality Measures Based on Current Flow"
@@ -123,7 +147,7 @@ note = "In STACS 2005, Lecture Notes in Computer Science 3404, pp. 533-544."
 [[paper]]
 id = "newman2005"
 family = 1
-order = 6
+order = 8
 authors = "Newman"
 year = "2005"
 title = "A measure of betweenness centrality based on random walks"
@@ -135,7 +159,7 @@ status = "todo"
 [[paper]]
 id = "brautbar2010"
 family = 1
-order = 7
+order = 9
 authors = "Brautbar, Kearns"
 year = "2010"
 title = "Local Algorithms for Finding Interesting Individuals in Large Networks"
@@ -148,7 +172,7 @@ note = "In Innovations in Computer Science (ICS 2010), pp. 188-199."
 [[paper]]
 id = "riondato2016"
 family = 1
-order = 8
+order = 10
 authors = "Riondato, Kornaropoulos"
 year = "2016"
 title = "Fast approximation of betweenness centrality through sampling"
@@ -160,7 +184,7 @@ status = "todo"
 [[paper]]
 id = "borassi2019"
 family = 1
-order = 9
+order = 11
 authors = "Borassi, Natale"
 year = "2019"
 title = "KADABRA is an ADaptive Algorithm for Betweenness via Random Approximation"
@@ -174,9 +198,70 @@ status = "todo"
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "estrada2005"
+id = "katz1953"
 family = 2
 order = 1
+authors = "Katz"
+year = "1953"
+title = "A New Status Index Derived from Sociometric Analysis"
+url = "https://doi.org/10.1007/bf02289026"
+kind = "method"
+root = "Katz1953"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "hubbell1965"
+family = 2
+order = 2
+authors = "Hubbell"
+year = "1965"
+title = "An Input-Output Approach to Clique Identification"
+url = "https://doi.org/10.2307/2785990"
+kind = "method"
+root = "Hubbell1965"
+status = "todo"
+
+[[paper]]
+id = "bonacich1972"
+family = 2
+order = 3
+authors = "Bonacich"
+year = "1972"
+title = "Factoring and weighting approaches to status scores and clique identification"
+url = "https://doi.org/10.1080/0022250x.1972.9989806"
+kind = "method"
+root = "Bonacich1972"
+status = "todo"
+
+[[paper]]
+id = "bonacich1987"
+family = 2
+order = 4
+authors = "Bonacich"
+year = "1987"
+title = "Power and Centrality: A Family of Measures"
+url = "https://doi.org/10.1086/228631"
+kind = "theory+method"
+root = "Bonacich1987"
+status = "todo"
+
+[[paper]]
+id = "ruhnau2000"
+family = 2
+order = 5
+authors = "Ruhnau"
+year = "2000"
+title = "Eigenvector-centrality — a node-centrality?"
+url = "https://doi.org/10.1016/s0378-8733(00)00031-9"
+kind = "theory"
+root = "Ruhnau2000"
+status = "todo"
+
+[[paper]]
+id = "estrada2005"
+family = 2
+order = 6
 authors = "Estrada, Rodríguez-Velázquez"
 year = "2005"
 title = "Subgraph centrality in complex networks"
@@ -189,7 +274,7 @@ starred = true
 [[paper]]
 id = "ballester2006"
 family = 2
-order = 2
+order = 7
 authors = "Ballester, Calvó-Armengol, Zenou"
 year = "2006"
 title = "Who's Who in Networks. Wanted: The Key Player"
@@ -201,7 +286,7 @@ status = "todo"
 [[paper]]
 id = "estrada2008"
 family = 2
-order = 3
+order = 8
 authors = "Estrada, Hatano"
 year = "2008"
 title = "Communicability in complex networks"
@@ -213,7 +298,7 @@ status = "todo"
 [[paper]]
 id = "martin2014"
 family = 2
-order = 4
+order = 9
 authors = "Martin, Zhang, Newman"
 year = "2014"
 title = "Localization and centrality in networks"
@@ -225,7 +310,7 @@ status = "todo"
 [[paper]]
 id = "benzi2015"
 family = 2
-order = 5
+order = 10
 authors = "Benzi, Klymko"
 year = "2015"
 title = "On the Limiting Behavior of Parameter-Dependent Network Centrality Measures"
@@ -239,9 +324,22 @@ status = "todo"
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "kleinberg1999"
+id = "brin1998"
 family = 3
 order = 1
+authors = "Brin, Page"
+year = "1998"
+title = "The anatomy of a large-scale hypertextual Web search engine"
+url = "https://doi.org/10.1016/s0169-7552(98)00110-x"
+kind = "method"
+root = "Brin1998"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "kleinberg1999"
+family = 3
+order = 2
 authors = "Kleinberg"
 year = "1999"
 title = "Authoritative sources in a hyperlinked environment"
@@ -254,7 +352,7 @@ starred = true
 [[paper]]
 id = "ng2001-link"
 family = 3
-order = 2
+order = 3
 authors = "Ng, Zheng, Jordan"
 year = "2001"
 title = "Stable algorithms for link analysis"
@@ -267,7 +365,7 @@ note = "In the 24th Annual International ACM SIGIR Conference on Research and De
 [[paper]]
 id = "jeh2003"
 family = 3
-order = 3
+order = 4
 authors = "Jeh, Widom"
 year = "2003"
 title = "Scaling personalized web search"
@@ -280,7 +378,7 @@ note = "In the 12th International Conference on World Wide Web (WWW 2003), pp. 2
 [[paper]]
 id = "boldi2005"
 family = 3
-order = 4
+order = 5
 authors = "Boldi, Santini, Vigna"
 year = "2005"
 title = "PageRank as a function of the damping factor"
@@ -291,9 +389,33 @@ status = "todo"
 note = "In the 14th International Conference on World Wide Web (WWW 2005), pp. 557-566."
 
 [[paper]]
+id = "bianchini2005"
+family = 3
+order = 6
+authors = "Bianchini, Gori, Scarselli"
+year = "2005"
+title = "Inside PageRank"
+url = "https://doi.org/10.1145/1052934.1052938"
+kind = "theory"
+root = "Bianchini2005"
+status = "todo"
+
+[[paper]]
+id = "serra-capizzano2005"
+family = 3
+order = 7
+authors = "Serra-Capizzano"
+year = "2005"
+title = "Jordan Canonical Form of the Google Matrix: A Potential Contribution to the PageRank Computation"
+url = "https://doi.org/10.1137/s0895479804441407"
+kind = "theory"
+root = "SerraCapizzano2005"
+status = "todo"
+
+[[paper]]
 id = "avrachenkov2007"
 family = 3
-order = 5
+order = 8
 authors = "Avrachenkov, Litvak, Nemirovsky, Osipova"
 year = "2007"
 title = "Monte Carlo Methods in PageRank Computation: When One Iteration is Sufficient"
@@ -305,7 +427,7 @@ status = "todo"
 [[paper]]
 id = "chung2007"
 family = 3
-order = 6
+order = 9
 authors = "Chung"
 year = "2007"
 title = "The heat kernel as the pagerank of a graph"
@@ -317,7 +439,7 @@ status = "todo"
 [[paper]]
 id = "bahmani2010"
 family = 3
-order = 7
+order = 10
 authors = "Bahmani, Chowdhury, Goel"
 year = "2010"
 title = "Fast incremental and personalized PageRank"
@@ -329,7 +451,7 @@ status = "todo"
 [[paper]]
 id = "chen2017"
 family = 3
-order = 8
+order = 11
 authors = "Chen, Litvak, Olvera-Cravioto"
 year = "2017"
 title = "Generalized PageRank on directed configuration networks"
@@ -341,7 +463,7 @@ status = "todo"
 [[paper]]
 id = "garavaglia2020"
 family = 3
-order = 9
+order = 12
 authors = "Garavaglia, van der Hofstad, Litvak"
 year = "2020"
 title = "Local weak convergence for PageRank"

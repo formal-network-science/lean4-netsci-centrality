@@ -28,12 +28,12 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Shortest paths and flows](#1-shortest-paths-and-flows) | 9 | 0 | 0 | 0 | 9 |
-| [2. Walks and spectra](#2-walks-and-spectra) | 5 | 0 | 0 | 0 | 5 |
-| [3. PageRank and link analysis](#3-pagerank-and-link-analysis) | 9 | 0 | 0 | 0 | 9 |
+| [1. Shortest paths and flows](#1-shortest-paths-and-flows) | 11 | 0 | 0 | 0 | 11 |
+| [2. Walks and spectra](#2-walks-and-spectra) | 10 | 0 | 0 | 0 | 10 |
+| [3. PageRank and link analysis](#3-pagerank-and-link-analysis) | 12 | 0 | 0 | 0 | 12 |
 | [4. Axioms and characterizations](#4-axioms-and-characterizations) | 7 | 0 | 0 | 0 | 7 |
 | [5. Ranking from directed interactions](#5-ranking-from-directed-interactions) | 1 | 0 | 0 | 0 | 1 |
-| **All** | **31** | **0** | **0** | **0** | **31** |
+| **All** | **41** | **0** | **0** | **0** | **41** |
 
 <!-- END catalog:summary -->
 
@@ -53,6 +53,8 @@ The starred papers (★) are a shorter route through the field.
 
 ### 1. Shortest paths and flows
 
+- [ ] Sabidussi (1966), [The Centrality Index of a Graph](https://doi.org/10.1007/bf02289527)
+- [ ] Freeman (1977), [A Set of Measures of Centrality Based on Betweenness](https://doi.org/10.2307/3033543)
 - [ ] ★ Freeman (1978), [Centrality in social networks conceptual clarification](https://doi.org/10.1016/0378-8733(78)90021-7)
 - [ ] Freeman, Borgatti, White (1991), [Centrality in valued graphs: A measure of betweenness based on network flow](https://doi.org/10.1016/0378-8733(91)90017-n)
 - [ ] ★ Brandes (2001), [A faster algorithm for betweenness centrality](https://doi.org/10.1080/0022250x.2001.9990249)
@@ -65,6 +67,11 @@ The starred papers (★) are a shorter route through the field.
 
 ### 2. Walks and spectra
 
+- [ ] ★ Katz (1953), [A New Status Index Derived from Sociometric Analysis](https://doi.org/10.1007/bf02289026)
+- [ ] Hubbell (1965), [An Input-Output Approach to Clique Identification](https://doi.org/10.2307/2785990)
+- [ ] Bonacich (1972), [Factoring and weighting approaches to status scores and clique identification](https://doi.org/10.1080/0022250x.1972.9989806)
+- [ ] Bonacich (1987), [Power and Centrality: A Family of Measures](https://doi.org/10.1086/228631)
+- [ ] Ruhnau (2000), [Eigenvector-centrality — a node-centrality?](https://doi.org/10.1016/s0378-8733(00)00031-9)
 - [ ] ★ Estrada, Rodríguez-Velázquez (2005), [Subgraph centrality in complex networks](https://doi.org/10.1103/PhysRevE.71.056103)
 - [ ] Ballester, Calvó-Armengol, Zenou (2006), [Who's Who in Networks. Wanted: The Key Player](https://doi.org/10.1111/j.1468-0262.2006.00709.x)
 - [ ] Estrada, Hatano (2008), [Communicability in complex networks](https://doi.org/10.1103/PhysRevE.77.036111)
@@ -73,10 +80,13 @@ The starred papers (★) are a shorter route through the field.
 
 ### 3. PageRank and link analysis
 
+- [ ] ★ Brin, Page (1998), [The anatomy of a large-scale hypertextual Web search engine](https://doi.org/10.1016/s0169-7552(98)00110-x)
 - [ ] ★ Kleinberg (1999), [Authoritative sources in a hyperlinked environment](https://doi.org/10.1145/324133.324140)
 - [ ] Ng, Zheng, Jordan (2001), [Stable algorithms for link analysis](https://doi.org/10.1145/383952.384003)
 - [ ] Jeh, Widom (2003), [Scaling personalized web search](https://doi.org/10.1145/775152.775191)
 - [ ] Boldi, Santini, Vigna (2005), [PageRank as a function of the damping factor](https://doi.org/10.1145/1060745.1060827)
+- [ ] Bianchini, Gori, Scarselli (2005), [Inside PageRank](https://doi.org/10.1145/1052934.1052938)
+- [ ] Serra-Capizzano (2005), [Jordan Canonical Form of the Google Matrix: A Potential Contribution to the PageRank Computation](https://doi.org/10.1137/s0895479804441407)
 - [ ] Avrachenkov, Litvak, Nemirovsky, Osipova (2007), [Monte Carlo Methods in PageRank Computation: When One Iteration is Sufficient](https://doi.org/10.1137/050643799)
 - [ ] Chung (2007), [The heat kernel as the pagerank of a graph](https://doi.org/10.1073/pnas.0708838104)
 - [ ] Bahmani, Chowdhury, Goel (2010), [Fast incremental and personalized PageRank](https://doi.org/10.14778/1929861.1929864)
